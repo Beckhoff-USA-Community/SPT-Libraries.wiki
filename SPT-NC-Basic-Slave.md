@@ -104,7 +104,7 @@ CASE State OF
 END_CASE
 ````
 #Result
-![image.png](/.attachments/image-9158b4d0-e15f-4eda-8322-f6cf02b86187.png)
+![image](https://user-images.githubusercontent.com/18381949/198605428-a7443797-3c31-434a-a036-50152117602a.png)
 
 
 
@@ -151,4 +151,4 @@ CASE State OF
 END_CASE
 ````
 #Result
-![image.png](/.attachments/image-f671647a-1396-4cdf-b854-0fd88d6fb1af.png)
+![image](https://user-images.githubusercontent.com/18381949/198605530-20507c09-9963-4ea5-9d68-65f91796574b.png)

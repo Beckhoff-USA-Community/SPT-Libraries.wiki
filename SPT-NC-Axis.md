@@ -255,7 +255,7 @@ CASE State OF
 END_CASE
 ````
 #Result
-![image.png](/.attachments/image-bd1d0948-5d44-4c8d-8da3-dd3b651ac480.png)
+![image](https://user-images.githubusercontent.com/18381949/198604985-1870ff9c-d68f-4554-8ea6-4ad52e49fcb3.png)
 
 #More states, but axes go where you want them to:
 ````
@@ -289,4 +289,4 @@ END_CASE
 ````
 
 #Result
-![image.png](/.attachments/image-e851e2fd-1b4a-4c75-8629-0fe40915f7d3.png)
+![image](https://user-images.githubusercontent.com/18381949/198605047-022961fe-6d96-4b5c-8cca-97586fe20ea9.png)

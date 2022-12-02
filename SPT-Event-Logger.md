@@ -7,6 +7,7 @@
   * [F_RaiseAlarmAndSetFlags](#f-raisealarmandsetflags)
   * [F_RaiseAlarmWithStringParameters](#f-raisealarmwithstringparameters)
   * [F_RaiseAlarmWithStringsAndFlags](#f-raisealarmwithstringsandflags)
+- [Changelog](#changelog)
 
 # Overview
 Contain helper functions for interacting with the Tc3_EventLogger library.
@@ -109,6 +110,10 @@ END_VAR
 
 Raises event associated with `Alarm`, sets `ErrorFlag` to `TRUE`, and copies the eventID associated with `Alarm` into `ErrorID`.  `String_n` are passed as arguments for contextual information. 
 
+# Changelog
+
+**3.0.0**
+- Initial release
 
 
 

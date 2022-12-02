@@ -1,11 +1,15 @@
+# Table of contents
+
 - [Class Diagram](#class-diagram)
 - [Interfaces](#interfaces)
-  * [I_BaseFB](#i-basefb)
-  * [I_CyclicFB](#i-cyclicfb)
+  - [I_BaseFB](#i_basefb)
+  - [I_CyclicFB](#i_cyclicfb)
+  - [|CyclicLogic|null|PUBLIC|Entry point for code execution|](#cycliclogicnullpublicentry-point-for-code-execution)
 - [Function Blocks](#function-blocks)
-  * [FB_BaseFB](#fb-basefb)
-  * [FB_CyclicFB](#fb-cyclicfb)
+  - [FB_BaseFB](#fb_basefb)
+  - [FB_CyclicFB](#fb_cyclicfb)
 - [Design Notes](#design-notes)
+- [Changelog](#changelog)
 # Class Diagram
 [![](https://mermaid.ink/img/pako:eNqNUtFugjAU_RVzn7YMCYgtSozJ0JmQuPmw7WUhWbpSHRlQU0oy5vh3KwV06sPuS9tzzj3npu0OKI8YeEATkufzmGwEScOspyp490nOFn6v3_-dqtOspElMF75mF35Lm2ZNNydVnaDt0A5dxyXfWBwTtKSeqbPeafBQk0mQSSbWhLLp9Ajf-avVsucXeXmOPQjBxQn4Og-eXjQazDVenae20_w3N8hiOePpNmGSnXDaZsk3Mb25vRrVXcyfpPuPXApCZRt02XR1wKttYEDKREriSL10LQ9BfrKUheCpbUTEVwhhVikdKSR_LjMKnhQFM6DYRkSy5mOAtyZJrtAtycDbwTd4A9syxw620QA5o6FrjZABJXh9bJkOdm00dMbYsjHClQE_nCuLg37kDl1njJCFbGy5td9bTepQFsWSi8fmZx6Wag8ZccWJ)](https://mermaid.live/edit#pako:eNqNUtFugjAU_RVzn7YMCYgtSozJ0JmQuPmw7WUhWbpSHRlQU0oy5vh3KwV06sPuS9tzzj3npu0OKI8YeEATkufzmGwEScOspyp490nOFn6v3_-dqtOspElMF75mF35Lm2ZNNydVnaDt0A5dxyXfWBwTtKSeqbPeafBQk0mQSSbWhLLp9Ajf-avVsucXeXmOPQjBxQn4Og-eXjQazDVenae20_w3N8hiOePpNmGSnXDaZsk3Mb25vRrVXcyfpPuPXApCZRt02XR1wKttYEDKREriSL10LQ9BfrKUheCpbUTEVwhhVikdKSR_LjMKnhQFM6DYRkSy5mOAtyZJrtAtycDbwTd4A9syxw620QA5o6FrjZABJXh9bJkOdm00dMbYsjHClQE_nCuLg37kDl1njJCFbGy5td9bTepQFsWSi8fmZx6Wag8ZccWJ)
 
@@ -59,3 +63,8 @@ END_IF
 
 ...code to run once initialization is complete
 ```
+
+# Changelog
+
+**3.0.0**
+- Initial release

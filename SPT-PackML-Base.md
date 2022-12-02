@@ -17,6 +17,7 @@
       - [HMI](#hmi)
       - [Monitoring](#monitoring)
       - [Primary & Acting States](#primary---acting-states)
+- [Changelog](#changelog)
 
 # Overview
 Basic structure and boilerplate code for components.  Components can be used natively within PackML Equipment Modules or by themselves in a non-PackML based project.
@@ -323,3 +324,10 @@ END_CASE
 
 SUPER^.Clearing();
 ````
+
+# Changelog
+**3.0.1**
+- Added RaiseAlarmWithStrings() method--name of module will be appended automatically
+
+**3.0.0**
+- Initial release

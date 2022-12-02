@@ -1,18 +1,18 @@
-
-# Table of contents
-
 - [Overview](#overview)
 - [Class Diagram](#class-diagram)
 - [Interfaces](#interfaces)
-  - [I_CamSlaveAxis](#i_camslaveaxis)
+  * [I_CamSlaveAxis](#i-camslaveaxis)
+    + [Properties](#properties)
+    + [Methods](#methods)
 - [Function Blocks](#function-blocks)
-  - [FB_CamSlaveAxis](#fb_camslaveaxis)
+  * [FB_CamSlaveAxis](#fb-camslaveaxis)
+    + [Notes](#notes)
+    + [Examples](#examples)
 - [DUTs](#duts)
-  - [ST_CamParameters](#st_camparameters)
-  - [ST_CamPoints](#st_campoints)
-  - [E_CamSyncMode](#e_camsyncmode)
+  * [ST_CamParameters](#st-camparameters)
+  * [ST_CamPoints](#st-campoints)
+  * [E_CamSyncMode](#e-camsyncmode)
 - [Changelog](#changelog)
-
 # Overview
 NC axis wrapper function block including basic Camming features.  This function block can be used without any PackML-related functions and does not by itself implement any of the component model interfaces.  Use `FB_Component_CamSlaveAxis` for PackML-based projects.
 

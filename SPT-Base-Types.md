@@ -4,7 +4,6 @@
 - [Interfaces](#interfaces)
   - [I_BaseFB](#i_basefb)
   - [I_CyclicFB](#i_cyclicfb)
-  - [|CyclicLogic|null|PUBLIC|Entry point for code execution|](#cycliclogicnullpublicentry-point-for-code-execution)
 - [Function Blocks](#function-blocks)
   - [FB_BaseFB](#fb_basefb)
   - [FB_CyclicFB](#fb_cyclicfb)

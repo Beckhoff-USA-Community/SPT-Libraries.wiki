@@ -2,6 +2,7 @@
 - [Motion Control](#motion-control)
   * [FB_Component_BasicAxis](#fb-component-basicaxis)
   * [FB_Component_BasicSlaveAxis](#fb-component-basicslaveaxis)
+  * [FB_Component_CamSlaveAxis](#fb-component-camslaveaxis)
 - [Sensors](#sensors)
   * [I_DigitalSensorBase](#i-digitalsensorbase)
     + [Properties](#properties)
@@ -9,8 +10,7 @@
   * [DUTs](#duts)
     + [E_DebounceMode](#e-debouncemode)
     + [E_SensorSimulationMode](#e-sensorsimulationmode)
-- [Other Components](#other-components)
-  * [Fanuc](#fanuc)
+- [Changelog](#changelog)
 
 # Overview
 Collection of function blocks implementing `I_ComponentBase` for use in PackML-based projects.  All components follow the pattern laid out in [HMI DUT Pattern](/SPT-Application-Framework/HMI-DUT-pattern).
@@ -37,6 +37,16 @@ Wrapper function block adding `I_ComponentBase` properties and methods to `FB_Ba
 - [SPT NC Axis](/SPT-Application-Framework/Framework-Libraries/SPT-NC-Axis)
 - [SPT NC Basic Slave](/SPT-Application-Framework/Framework-Libraries/SPT-NC-Basic-Slave)
 
+## FB_Component_CamSlaveAxis
+````
+FUNCTION_BLOCK FB_Component_CamSlaveAxis EXTENDS FB_ComponentBase IMPLEMENTS I_CamSlaveAxis
+````
+
+Wrapper function block adding `I_ComponentBase` properties and methods to `FB_CamSlaveAxis`.  All motion method calls have the same signature as `FB_BasicAxis` and `FB_CamSlaveAxis`.
+**See also:**
+- [SPT Component Base](/SPT-Application-Framework/Framework-Libraries/SPT-Components-Base)
+- [SPT NC Axis](/SPT-Application-Framework/Framework-Libraries/SPT-NC-Axis)
+- [SPT NC Cam Slave](/SPT-Application-Framework/Framework-Libraries/SPT-NC-Cam-Slave)
 
 # Sensors
 ## I_DigitalSensorBase
@@ -78,3 +88,16 @@ TYPE E_SensorSimulationMode : (
     );
 END_TYPE
 ````
+
+# Changelog
+**3.0.3**
+- Added supporting logic for HomeMethod/ResetMethod calls, null pointer checks
+
+**3.0.2**
+- Not all event classes were being evaluated for severity
+
+**3.0.1**
+- Removed ratio >= 0 validation.  Setting ratio to zero will cause slave to stop without decoupling.
+
+**3.0.0**
+- Initial release

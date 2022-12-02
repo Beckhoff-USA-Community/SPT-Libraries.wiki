@@ -8,9 +8,7 @@
   * [FB_BasicSlaveAxis](#fb-basicslaveaxis)
     + [Notes](#notes)
     + [Examples](#examples)
-      - [Couple two axes at 1:1 ratio](#couple-two-axes-at-1-1-ratio)
-      - [Adjusting ratio on the fly](#adjusting-ratio-on-the-fly)
-      - [Phase adjustments using multimaster gearing](#phase-adjustments-using-multimaster-gearing)
+- [Changelog](#changelog)
 
 # Overview
 NC axis wrapper function block including basic coupling features (Gearing).  This function block can be used without any PackML-related functions and does not by itself implement any of the component model interfaces.  Use `FB_Component_BasicSlaveAxis` for PackML-based projects.
@@ -58,7 +56,7 @@ Complete implementation of I_BasicSlaveAxis.  For use as a PackML component, use
 - See `FB_BasicAxis` for documentation of base motion funcntions
 
 ### Examples
-#### Couple two axes at 1:1 ratio
+**Couple two axes at 1:1 ratio**
 ````
 CASE State OF
   0:
@@ -76,7 +74,7 @@ END_CASE
 
 ````
 
-#### Adjusting ratio on the fly
+**Adjusting ratio on the fly**
 ````
 CASE State OF
   0:
@@ -103,14 +101,14 @@ CASE State OF
     END_IF	
 END_CASE
 ````
-#Result
-![image](https://user-images.githubusercontent.com/18381949/198605428-a7443797-3c31-434a-a036-50152117602a.png)
+**Result**
+![image.png](/.attachments/image-9158b4d0-e15f-4eda-8322-f6cf02b86187.png)
 
 
 
 
 
-#### Phase adjustments using multimaster gearing
+**Phase adjustments using multimaster gearing**
 You can gear a second (and third/fourth) master to the same slave axis.  This can be useful when you need to make phase adjustments to a master/slave coupling (conveyor gapping, etc.)  Moves made to the additional masters are superimposed against the other masters according to the dynamics of the phase adjustment moves.
 ````
 CASE State OF
@@ -150,5 +148,20 @@ CASE State OF
     END_IF
 END_CASE
 ````
-#Result
-![image](https://user-images.githubusercontent.com/18381949/198605530-20507c09-9963-4ea5-9d68-65f91796574b.png)
+**Result**
+![image.png](/.attachments/image-f671647a-1396-4cdf-b854-0fd88d6fb1af.png)
+
+
+
+# Changelog
+**3.0.3**
+- Added logic to support cyclical call to FBs assigned to HomeMethod and ResetMethod--previously these FBs needed to be called cyclically outside of the axis instance
+
+**3.0.2**
+- Changed reset interlock logic to allow Reset() to be called while coupled in order to reset flags.  Coupled axes need to be reset via reset of the master.
+
+**3.0.1**
+- Removed ratio >= 0 validation.  Setting ratio to zero will cause slave to stop without decoupling.
+
+**3.0.0**
+- Initial release

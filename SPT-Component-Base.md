@@ -14,7 +14,8 @@
       - [Monitoring()](#monitoring--)
       - [RaiseAlarm()](#raisealarm--)
       - [RaiseAlarmWithStrings()](#raisealarmwithstrings--)
-
+      - [RaiseEventWithStrings()](#raiseeventwithstrings--)
+- [Changelog](#changelog)
 # Overview
 Basic structure and boilerplate code for components.  Components can be used natively within PackML Equipment Modules or by themselves in a non-PackML based project.
 
@@ -198,3 +199,25 @@ VAR_INPUT
 END_VAR
 `````
 Raises an alarm with optional contextual information.  In actuality the event being raised takes 3 string arguments, but the component's `Name` is automatically passed as the first argument.
+
+#### RaiseEventWithStrings()
+````
+METHOD PROTECTED RaiseEventWithStrings
+VAR_IN_OUT
+    Alarm : FB_TcAlarm;
+END_VAR
+
+VAR_INPUT
+    String_1 : STRING;
+    String_2 : STRING;
+END_VAR
+`````
+Raises an **event** with optional contextual information.  In actuality the event being raised takes 3 string arguments, but the component's `Name` is automatically passed as the first argument.  **Events** do not set the `Error` bit when they are raised.
+
+
+# Changelog
+**3.0.1**
+- Added RaiseEventWithStrings()
+
+**3.0.0**
+- Initial release

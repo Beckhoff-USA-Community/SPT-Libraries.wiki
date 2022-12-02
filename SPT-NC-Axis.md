@@ -18,10 +18,7 @@
       - [HomeMethod](#homemethod)
       - [ResetMethod](#resetmethod)
     + [Examples](#examples)
-      - [Enabling Axis](#enabling-axis)
-      - [Command a discrete move](#command-a-discrete-move)
-      - [Command a velocity move and then change velocity](#command-a-velocity-move-and-then-change-velocity)
-      - [Proper sequencing of multiple axes](#proper-sequencing-of-multiple-axes)
+- [Changelog](#changelog)
 
 # Overview
 General-purpose NC axis wrapper function block.  This function block can be used without any PackML-related functions and does not by itself implement any of the component model interfaces.  Use FB_Component_BasicAxis for PackML-based projects.
@@ -172,7 +169,7 @@ You can optionally assign an external sequence of events to occur when the `Home
 You can optionally assign an external sequence of events to occur when the `Reset()` method is called.  This can be useful, for instance, when using an AX5000 or some drive that needs a separate reset routine to be called in addition to MC_Reset.  Assigning a function block which implements `I_MotionSequence` will automatically assign the axis' `AXIS_REF` for use in whatever function blocks you choose.  The instantiation of custom reset routine function block should take place in the parent of the `FB_BasicAxis` instance.  **The default behavior is to call MC_Reset when this property is not set and the Reset() method is called.** 
 
 ### Examples
-#### Enabling Axis
+**Enabling Axis**
 ````
 MyAxis.CyclicLogic();
 
@@ -190,7 +187,7 @@ CASE State OF
 END_CASE
 ````
 
-#### Command a discrete move
+**Command a discrete move**
 ````
 CASE State OF
   0:
@@ -209,7 +206,7 @@ CASE State OF
 END_CASE
 ````
 
-#### Command a velocity move and then change velocity
+**Command a velocity move and then change velocity**
 ````
 CASE State OF
   0:
@@ -228,10 +225,10 @@ CASE State OF
 END_CASE
 ````
 
-#### Proper sequencing of multiple axes
+**Proper sequencing of multiple axes**
 Resist the temptation to combine commands to multiple axes in the same state/line.  Depending on the command, you can find yourself in a race condition.
 
-#Less typing, more headaches:
+**Less typing, more headaches:**
 ````
 CASE State OF
   0:
@@ -254,10 +251,10 @@ CASE State OF
     END_IF
 END_CASE
 ````
-#Result
+**Result**
 ![image](https://user-images.githubusercontent.com/18381949/198604985-1870ff9c-d68f-4554-8ea6-4ad52e49fcb3.png)
 
-#More states, but axes go where you want them to:
+**More states, but axes go where you want them to:**
 ````
 CASE State OF
   0:
@@ -288,5 +285,16 @@ CASE State OF
 END_CASE
 ````
 
-#Result
+**Result**
 ![image](https://user-images.githubusercontent.com/18381949/198605047-022961fe-6d96-4b5c-8cca-97586fe20ea9.png)
+
+# Changelog
+**3.0.2**
+- Added logic to support cyclical call to FBs assigned to HomeMethod and ResetMethod--previously these FBs needed to be called cyclically outside of the axis instance
+- Changed _HomeMethod/_ResetMethod to ipHomeMethod/ipResetMethod to follow SPT naming conventions
+
+**3.0.1**
+- Added property for axis parameters
+
+**3.0.0**
+- Initial release

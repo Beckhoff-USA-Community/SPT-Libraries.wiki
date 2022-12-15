@@ -289,6 +289,10 @@ END_CASE
 ![image](https://user-images.githubusercontent.com/18381949/198605047-022961fe-6d96-4b5c-8cca-97586fe20ea9.png)
 
 # Changelog
+**3.0.3**
+- Added some tracing hints
+- Stop() can now be called if an FB error has occurred but did not create an NC fault
+
 **3.0.2**
 - Added logic to support cyclical call to FBs assigned to HomeMethod and ResetMethod--previously these FBs needed to be called cyclically outside of the axis instance
 - Changed _HomeMethod/_ResetMethod to ipHomeMethod/ipResetMethod to follow SPT naming conventions

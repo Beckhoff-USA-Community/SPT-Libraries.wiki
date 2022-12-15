@@ -154,6 +154,9 @@ END_CASE
 
 
 # Changelog
+**3.0.4**
+- Fixed Reset() was not making SUPER^.Reset() call and was leaving errors hanging
+
 **3.0.3**
 - Added logic to support cyclical call to FBs assigned to HomeMethod and ResetMethod--previously these FBs needed to be called cyclically outside of the axis instance
 

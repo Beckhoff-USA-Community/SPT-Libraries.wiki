@@ -326,6 +326,9 @@ SUPER^.Clearing();
 ````
 
 # Changelog
+**3.0.2**
+- Removed unused library reference (Tc3_System)
+
 **3.0.1**
 - Added RaiseAlarmWithStrings() method--name of module will be appended automatically
 

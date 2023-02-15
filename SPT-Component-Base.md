@@ -216,6 +216,9 @@ Raises an **event** with optional contextual information.  In actuality the even
 
 
 # Changelog
+**3.0.2**
+- Changed the parameter datatype for COMPONENT_BASE_ALARM_COUNT from UDINT to UINT.  ARRAY[*] implicily converts to DINT—causes compiler warning.
+
 **3.0.1**
 - Added RaiseEventWithStrings()
 

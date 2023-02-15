@@ -90,6 +90,9 @@ END_TYPE
 ````
 
 # Changelog
+**3.0.4**
+- Added display text for CamSlaveAxis events
+
 **3.0.3**
 - Added supporting logic for HomeMethod/ResetMethod calls, null pointer checks
 

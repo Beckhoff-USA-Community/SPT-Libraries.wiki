@@ -326,6 +326,18 @@ SUPER^.Clearing();
 ````
 
 # Changelog
+**3.0.3**
+- Added ControlSource callback to property setters.  ModeCommand / StateCommand now notify all registered ControlSource(s) that a mode/state command has taken place 
+- Added display texts 
+- Added the {0} - to the 3 base alarm translation texts 
+- Fix Alarm handling methods to change state 
+- Removed all use of E_PMLProtectedUnitMode 
+- Added default action to the Alarm handling 
+- **BREAKING CHANGE!!**
+  - Existing projects based on this library must change the UNIT_MODE_DEFAULT parameter to a member of E_PMLUnitMode enumeration 
+![image](https://user-images.githubusercontent.com/18381949/219169509-95820d18-55cf-4f57-8d6c-52ef6c78bf06.png)
+
+
 **3.0.2**
 - Removed unused library reference (Tc3_System)
 

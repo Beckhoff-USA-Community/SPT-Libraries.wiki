@@ -120,5 +120,6 @@ Internal function block whose purpose is to listen to the event logger, filterin
 # Changelog
 **3.0.1**
 - Changed base tracing event definition to include context info in message text vs JSON attribute
+
 **3.0.0**
 - Initial release

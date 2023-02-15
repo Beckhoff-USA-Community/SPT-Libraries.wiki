@@ -289,6 +289,9 @@ END_CASE
 ![image](https://user-images.githubusercontent.com/18381949/198605047-022961fe-6d96-4b5c-8cca-97586fe20ea9.png)
 
 # Changelog
+**3.0.5**
+- MoveVelocity.InVelocity will now reset the Busy bit of the FB
+
 **3.0.4**
 - Changed MoveVelocity() to allow 0 as valid velocity input
 

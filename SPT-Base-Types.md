@@ -94,6 +94,9 @@ END_IF
 ```
 
 # Changelog
+**3.0.2**
+- Fixed bug in TraceWithJson()
+
 **3.0.1**
 - Added global tracing methods to FB_BaseFB
 

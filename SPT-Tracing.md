@@ -118,6 +118,10 @@ Internal function block whose purpose is to listen to the event logger, filterin
 
 ---
 # Changelog
+**3.0.2**
+- Fixed issue where only one trace message per scan was being sent
+- Pinned tracing event classes to separate TMC file
+
 **3.0.1**
 - Changed base tracing event definition to include context info in message text vs JSON attribute
 

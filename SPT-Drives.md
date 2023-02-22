@@ -24,6 +24,9 @@ FB_ResetRoutine_SoEDrive EXTENDS FB_BaseFB IMPLEMENTS I_MotionSequence
 Issues a SoE reset command, followed by `MC_Reset`.  For use with AX5000 drives.
 
 # Changelog
+**3.0.2**
+- Fixed issue in AX5000 reset where MC_Reset was not called with Execute:=TRUE
+
 **3.0.1**
 - Changed base class from FB_BaseFB to FB_CyclicFB
 - Moved state machine logic from FB body to CyclicLogic() method

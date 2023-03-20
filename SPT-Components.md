@@ -90,6 +90,12 @@ END_TYPE
 ````
 
 # Changelog
+**3.0.5.1**
+- Added properties to FB_Component_BasicSlaveAxis and FB_Component_CamSlaveAxis to support InhibitFeedPositive/InhibitFeedNegative
+
+**3.0.5**
+- Added properties to FB_Component_BasicAxis to support InhibitFeedPositive/InhibitFeedNegative
+
 **3.0.4**
 - Added display text for CamSlaveAxis events
 

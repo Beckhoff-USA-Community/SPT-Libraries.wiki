@@ -40,6 +40,8 @@ Defines basic required functionality for a basic NC axis (no coupling--see FB_Ba
 |Override|LREAL|RW|Get/Set axis override (100.0 = 100%)|
 |HomeMethod|I_MotionSequence|WO|Assign a custom homing method|
 |ResetMethod|I_MotionSequence|WO|Assign a custom reset method|
+|InhibitFeedPositive|BOOL|WO|When TRUE, motion in the positive direction is not allowed|
+|InhibitFeedNegative|BOOL|WO|When TRUE, motion in the negative direction is not allowed|
 
 #### Dynamics
 |**Property**|**Type**|**Access**|**Description**|
@@ -289,6 +291,12 @@ END_CASE
 ![image](https://user-images.githubusercontent.com/18381949/198605047-022961fe-6d96-4b5c-8cca-97586fe20ea9.png)
 
 # Changelog
+**3.0.7**
+- Added InhibitFeedPositive/InhibitFeedNegative to I_BasicAxis and FB_BasicAxis.  This provides a convenient place to connect, for example, limit switches.  Value is sent directly to MC_Power.  If left unconnected, motion in both directions will be allowed by default.
+
+**3.0.6**
+- Removed Busy check on Enable() method.  This was causing issues with attached I_MotionSequence FBs that needed to call methods on the underlying axis.  For example, setting the position offset in AX8000 requires drive to be disabled.  When I_MotionSequence is Busy, the underlying FB_BasicAxis instance is also busy.  This may need to be revisited for other corner cases.
+
 **3.0.5**
 - MoveVelocity.InVelocity will now reset the Busy bit of the FB
 

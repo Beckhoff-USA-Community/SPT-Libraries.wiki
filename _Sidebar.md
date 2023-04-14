@@ -1,2 +1,2 @@
-#Legacy Libraries
+# Legacy Libraries
 [SPT](SPT-Component-Base)

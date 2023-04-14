@@ -1,1 +1,0 @@
-These libraries are now deprecated and are made available only to exist existing applications.

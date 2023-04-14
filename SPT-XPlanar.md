@@ -1,22 +1,3 @@
-- [Overview](#overview)
-- [Class Diagram](#class-diagram)
-- [Interfaces](#interfaces)
-  * [I_XPlanarMover](#I_XPlanarMover)
-    + [Properties](#properties)
-    + [Move Commands](#Move Commands)
-  * [I_XPlanarStation](#I_XPlanarStation)
-    + [Properties](#properties-1)
-    + [Methods](#methods-1)
-  * [I_XPlanarTrack](#I_XPlanarTrack)
-    + [Properties](#properties-1)
-    + [Methods](#methods-1)
-- [Function Blocks](#function-blocks)
-  * [FB_Component_XPlanar](#FB_Component_XPlanar function block)
-    + [Notes](#notes)
-    + [Properties](#properties-2)
-    + [Methods](#Methods)
- * [Sub Component Function Blocks](#Sub Component Function Blocks)
-- [Changelog](#changelog)
 
 # Overview
 A modular XPlanar control component function block with minimal overhead built on the XPlanar Standard and XPlanar Utility libraries that can easily scale to custom and/or larger projects.  This function block can be used within the SPT PackML framework or any other architecture.

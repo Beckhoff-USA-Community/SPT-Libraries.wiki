@@ -2,7 +2,7 @@
 # Overview
 A modular XPlanar control component function block with minimal overhead built on the XPlanar Standard and XPlanar Utility libraries that can easily scale to custom and/or larger projects.  This function block can be used within the SPT PackML framework or any other architecture.
 
-For startup information refer to the following document.
+For screenshots and notes on getting started please refer to the following document.
 [SPT_XPlanar Quick Start.pdf](https://github.com/Beckhoff-USA-Community/SPT-Libraries/files/11235422/SPT_XPlanar.Quick.Start.pdf)
 
 # Class Diagram

@@ -8,6 +8,7 @@
 [SPT Utilities](SPT-Utilities)<br>
 [SPT XPlanar](SPT-XPlanar)<br>
 [SPT XTS](SPT-XTS)<br>
+  - [Station Programming Notes](XTS-Station-Programming-Notes)
 # Legacy Libraries
 [SPT Component Base](SPT-Component-Base)<br>
 [SPT Drives](SPT-Drives)<br>

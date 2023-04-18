@@ -96,10 +96,10 @@ VAR
 	Station2 : FB_XTS_SimpleStation;
 	Station3 : FB_XTS_QueueStation;
 	Station4 : FB_XTS_SimpleStation;
-	StationConfig_Station1 : ST_StationConfig;
-	StationConfig_Station2 : ST_StationConfig;
-	StationConfig_Station3 : ST_StationConfig;
-	StationConfig_Station4 : ST_StationConfig;
+	StationConfig_Station1 : ST_XTSStationConfig;
+	StationConfig_Station2 : ST_XTSStationConfig;
+	StationConfig_Station3 : ST_XTSStationConfig;
+	StationConfig_Station4 : ST_XTSStationConfig;
 	ipStations : ARRAY[0..TcIoXtsEnvironmentParameterList.MaxXtsInfoServer * TcIoXtsEnvironmentParameterList.MaxXtsInfoStation] OF I_XTS_ApplicationStation;
 END_VAR
 ````

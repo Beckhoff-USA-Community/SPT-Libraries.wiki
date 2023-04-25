@@ -714,5 +714,8 @@ END_TYPE
 
 
 # Changelog
+**3.1.1**
+- Fixed error in FB_Ringbuffer_xxx blocks where GetNewFB() always returned a pointer to MC_MoveAbsolute
+
 **3.1.0**
 - Migrated SPT_NC_Homing, SPT_NC_Drives, SPT_NC_Axis, SPT_NC_Basic_Slave, SPT_NC_CamSlave
